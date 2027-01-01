@@ -20,7 +20,8 @@ for u in "$@"; do
   URLS="$URLS${URLS:+,}\"$u\""
 done
 
-curl -sS -o /dev/null -w "IndexNow: HTTP %{http_code} (200/202 = ontvangen)\n" \
+# --ssl-no-revoke: op Windows faalt curl anders met exit 35 (certificaatcontrole)
+curl -sS --ssl-no-revoke -o /dev/null -w "IndexNow: HTTP %{http_code} (200/202 = ontvangen)\n" \
   -X POST https://api.indexnow.org/indexnow \
   -H "Content-Type: application/json; charset=utf-8" \
   -d "{\"host\":\"$HOST\",\"key\":\"$KEY\",\"keyLocation\":\"https://$HOST/indexnow-$KEY.txt\",\"urlList\":[$URLS]}"
