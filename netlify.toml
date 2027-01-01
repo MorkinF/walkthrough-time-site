@@ -21,6 +21,34 @@
   status = 301
   force = true
 
+# Netlify serveert privacy-policy.html ook als /privacy-policy. Twee adressen
+# voor één pagina = dubbele titel in zoekmachines, dus de kale variant krijgt
+# een 301 naar de .html-URL (die in de sitemap en de links staat).
+# `force = true` is nodig omdat Netlify anders het bestand serveert en de regel overslaat.
+[[redirects]]
+  from = "/privacy-policy"
+  to = "/privacy-policy.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/privacy-policy-en"
+  to = "/privacy-policy-en.html"
+  status = 301
+  force = true
+
+# Beveiligingsheaders op elke pagina. De CSP mag strikt zijn omdat de site
+# alles zelf host (geen CDN, fonts of analytics). 'unsafe-inline' is nodig voor
+# het inline doorstuur-script op /app en de <style>-blokken op de privacypagina's.
+# Voeg je ooit een externe dienst toe (bijv. een embed), breid deze regel dan uit.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
 # Long-cache the static assets (images/css/js are versioned by edits, html stays fresh).
 [[headers]]
   for = "/images/*"

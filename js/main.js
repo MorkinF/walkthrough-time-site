@@ -15,8 +15,8 @@ document.addEventListener('DOMContentLoaded', () => {
    ============================================ */
 const translations = {
   nl: {
-    'meta.title': 'Walk Through Time — Ontdek de verborgen geschiedenis van je stad',
-    'meta.description': "Wandel door eeuwen geschiedenis in historische Nederlandse steden. Een audio-tour app met ingekleurde reconstructies van het verleden, historische kaarten en 74 locaties in Deventer, Zutphen, Zwolle, Amersfoort en Nijmegen. Meer steden volgen.",
+    'meta.title': 'Walk Through Time: de verborgen geschiedenis van je stad',
+    'meta.description': "Audio-tour app voor historische Nederlandse steden, met ingekleurde reconstructies en historische kaarten. In Deventer, Zutphen, Zwolle, Amersfoort en Nijmegen.",
 
     'nav.features': 'Functies',
     'nav.discover': 'Ontdek',
@@ -99,7 +99,7 @@ const translations = {
     'newsletter.text': 'Deventer, Zutphen, Zwolle en Amersfoort staan live, Nijmegen is net begonnen. Er volgen meer steden. Laat je e-mail achter, dan laten we het je weten.',
     'form.placeholder': 'jouw@email.nl',
     'form.button': 'Hou me op de hoogte',
-    'form.note': 'We gebruiken je e-mail alleen voor nieuws over nieuwe steden, niets anders.',
+    'form.note': 'We gebruiken je e-mail alleen voor nieuws over nieuwe steden, niets anders. <a href="privacy-policy.html">Lees ons privacybeleid</a>.',
     'form.success': 'Bedankt! We laten het je weten zodra er een nieuwe stad live is.',
     'form.error': 'Er ging iets mis. Mail ons gerust op walkthroughtime0570@gmail.com.',
 
@@ -109,8 +109,8 @@ const translations = {
   },
 
   en: {
-    'meta.title': 'Walk Through Time — Discover the Hidden History of Your City',
-    'meta.description': 'Walk through centuries of history in historic Dutch cities. An audio tour app with colour reconstructions of the past, historical maps, and 74 locations across Deventer, Zutphen, Zwolle, Amersfoort and Nijmegen. More cities on the way.',
+    'meta.title': 'Walk Through Time: the hidden history of your city',
+    'meta.description': 'Audio tour app for historic Dutch cities, with colour reconstructions and historical maps. In Deventer, Zutphen, Zwolle, Amersfoort and Nijmegen.',
 
     'nav.features': 'Features',
     'nav.discover': 'Discover',
@@ -193,7 +193,7 @@ const translations = {
     'newsletter.text': "Deventer, Zutphen, Zwolle and Amersfoort are live, and Nijmegen has just started. More cities are on the way. Leave your email and we'll let you know.",
     'form.placeholder': 'you@email.com',
     'form.button': 'Notify me',
-    'form.note': "We'll only use your email for news about new cities, nothing else.",
+    'form.note': "We'll only use your email for news about new cities, nothing else. <a href='privacy-policy-en.html'>Read our privacy policy</a>.",
     'form.success': "Thanks! We'll let you know as soon as a new city goes live.",
     'form.error': 'Something went wrong. Feel free to email us at walkthroughtime0570@gmail.com.',
 
